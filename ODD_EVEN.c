@@ -10,15 +10,12 @@ int main(void) {
         return 1;
     }
 
-    // Work with the absolute value to handle negative numbers correctly
     temp = abs(num);
 
-    // Repeatedly subtract 2 using a loop until the value is less than 2
     while (temp >= 2) {
         temp -= 2;
     }
 
-    // Evaluate the remaining value (0 = Even, 1 = Odd)
     if (temp == 0) {
         printf("%d is EVEN.\n", num);
     } else {
